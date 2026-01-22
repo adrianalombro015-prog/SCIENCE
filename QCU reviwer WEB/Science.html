@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Science</title>
+
+    <style>
+        
+        /* Overall */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            padding-top: 10px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Navbar */
+
+        ul {
+            list-style: none;
+            display: flex;
+            justify-content: space-evenly;
+            font-size: 40px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* Layout */
+
+        .START {
+            padding: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #Skin {
+            background-color: rgba(0, 0, 0, 0.637);
+            border-radius: 40px;
+            padding: 30px;
+        }
+
+        .skien {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-areas: "img1 img2";
+            gap: 20px;
+            align-items: center;
+        }
+
+        #Skin h1 {
+            color: white;
+            text-align: center;
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        #Skin p {
+            font-size: 20px;
+            padding: 10px;
+            border-radius: 10px;
+            background-color: black;
+            color: antiquewhite;
+            grid-area: img2;
+        }
+
+        .skien img {
+            grid-area: img1;
+            width: 800px;
+            height: 500px;
+            border-radius: 20px;
+            justify-self: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <ul>
+            <li><a href="home.html">HOME</a></li>
+            <li><a href="#Brain">BRAIN</a></li>
+            <li><a href="#Skin">SKIN</a></li>
+            <li><a href="#EarthAndScience">EARTH</a></li>
+        </ul>
+    </nav>
+
+    <div class="START">
+
+        <!-- BRAIN SECTION -->
+        <div id="Brain"></div>
+
+        <!-- SKIN SECTION -->
+        <div id="Skin">
+            <h1>LAYER OF HUMAN SKIN</h1>
+
+            <div class="skien">
+                <img src="skin.png" alt="skin image">
+                <p>
+                    Skin is your body's largest organ, acting as a vital barrier against germs,
+                    injury, and UV light, while regulating temperature, preventing dehydration,
+                    allowing sensation, producing Vitamin D, and storing fat and water.
+                </p>
+                <p>
+                    Your skin has three main layers: the outer epidermis (protection, waterproof barrier), the
+                    middle dermis (connective tissue, nerves, vessels, glands, follicles), and the deepest
+                    hypodermis (fat, insulation, shock absorption). These layers work together to form the
+                    body's largest organ, protecting against pathogens, regulating temperature, and
+                    providing sensation.
+                </p>
+            </div>
+        </div>
+
+        <!-- EARTH SECTION -->
+        <div id="EarthAndScience"></div>
+
+    </div>
+
+</body>
+</html>
